@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJERCICIOSDEJAVA</title>
+</head>
+
+<body style="color: black;">
+
+    <!-- BOTÓN QUE CAMBIA EL TEXTO -->
+    <h2 id="textoCambio">Hola soy java script</h2>
+
+    <button
+        style="font-size: 25px; padding: 10px 20px;"
+        onclick="
+            let t = document.getElementById('textoCambio');
+            if(t.innerHTML === 'Hola soy java scrip'){
+                t.innerHTML = 'Estoy haciendo los ejercicios';
+            } else {
+                t.innerHTML = 'Hola soy java scrip';
+            }
+        ">
+        Cambiar Texto
+    </button>
+
+    <h1>Ejercicio de JavaScript</h1>
+
+    <!-- CARAS -->
+    <img id="cara" src="src/alegre.png" width="150">
+
+    <button onclick="document.getElementById('cara').src='src/triste.png'">Triste</button>
+    <button onclick="document.getElementById('cara').src='src/alegre.png'">Alegre</button>
+    <button onclick="document.getElementById('cara').src='src/normal.png'">Normal</button>
+
+    <br><br>
+
+    <!-- DÍA Y NOCHE -->
+    <img id="diaNoche" src="src/sol.jpeg" width="150">
+
+    <button 
+        style="font-size: 25px; padding: 15px 30px;"
+        onclick="
+            let img = document.getElementById('diaNoche');
+            if(img.src.includes('src/sol.jpeg')){
+                img.src = 'src/luna.jpg';
+                document.body.style.backgroundColor = 'black';
+                document.body.style.color = 'white';    // CAMBIO DE LETRA A BLANCA
+            } else {
+                img.src = 'src/sol.jpeg';
+                document.body.style.backgroundColor = 'white';
+                document.body.style.color = 'black';    // CAMBIO DE LETRA A NEGRA
+            }
+        ">
+        DIA Y NOCHE
+    </button>
+
+    <br><br>
+
+    <!-- ÁRBOL QUE APARECE Y DESAPARECE -->
+    <img id="arbol" src="src/arbol.png" width="150" style="display:block">
+
+    <button onclick="
+        let ar = document.getElementById('arbol');
+        if(ar.style.display === 'none'){
+            ar.style.display = 'block';
+        } else {
+            ar.style.display = 'none';
+        }
+    ">
+        Mostrar / Ocultar Árbol
+    </button>
+   
+    <p>
+
+El DOM (siglas de Document Object Model, o Modelo de Objetos del Documento) es una interfaz de programación para documentos HTML y XML. Representa la estructura de una página web como un árbol de objetos, permitiendo a los lenguajes de programación, como JavaScript, acceder a los elementos del documento y manipular su contenido, estructura y estilo de forma dinámica.
+¿Cómo funciona el DOM?
+Cuando un navegador web carga una página HTML, crea internamente una representación en memoria de esa página. Esta representación es el DOM y sigue una estructura jerárquica de árbol.
+Documento: Es el nodo raíz del árbol, que representa toda la página web.
+Elementos: Cada etiqueta HTML (como <body>, <h1>, <div>, <p>) se convierte en un objeto, o nodo, dentro del árbol.
+Atributos: Los atributos de las etiquetas (id, class, src, etc.) también se representan como nodos.
+Contenido de texto: El texto dentro de las etiquetas también es un nodo.
+¿Para qué sirve?
+El DOM actúa como un puente entre la página web estática y el código de programación, permitiendo que los desarrolladores:
+Modifiquen el contenido: Actualicen textos o imágenes sin recargar la página.
+Cambien la estructura: Añadan, eliminen o reordenen elementos HTML.
+Alteran el estilo: Cambien las propiedades CSS para modificar la apariencia de los elementos.
+Manejen eventos: Reaccionen a las interacciones del usuario, como clics en botones o entradas de texto.
+Ejemplo de manipulación del DOM
+Imagina un documento HTML simple:
+Usa el código con precaución.
+
+Con JavaScript, podrías manipular este documento a través del DOM de la siguiente manera:
+javascript
+// Acceder al elemento con el id "titulo"
+const tituloElemento = document.getElementById('titulo');
+
+// Modificar el contenido del elemento
+tituloElemento.textContent = '¡Hola, desde JavaScript!';
+
+// Crear un nuevo párrafo
+const nuevoParrafo = document.createElement('p');
+nuevoParrafo.textContent = 'Este párrafo ha sido añadido con JavaScript.';
+
+// Añadir el nuevo párrafo al cuerpo del documento
+document.body.appendChild(nuevoParrafo);
+Usa el código con precaución.
+
+Este código permite modificar el contenido del <h1> y añadir un nuevo <p> sin necesidad de recargar la página, haciendo que el sitio web sea interactivo y dinámico.
+</p>
+
+<button on click="
+document.getElementbyTag('p').style.color='blue';
+document.getElementbyTag('p').style.size=
+
+
+
+</body>
+</html>
